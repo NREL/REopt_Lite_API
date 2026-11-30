@@ -2,7 +2,7 @@
 
 julia_version = "1.13.2"
 manifest_format = "2.1"
-project_hash = "fa4b984bd52f66dc2042f82fc06be9bf513857a2"
+project_hash = "8288086a91c8436b6dde48d196d0a81b3c29059e"
 
 [[deps.ASL_jll]]
 deps = ["Artifacts", "JLLWrappers", "Libdl"]
@@ -1178,11 +1178,10 @@ version = "1.11.0"
 
 [[deps.REopt]]
 deps = ["ArchGDAL", "CSV", "CoolProp", "DataFrames", "Dates", "DelimitedFiles", "HTTP", "JLD", "JSON", "JuMP", "LinDistFlow", "LinearAlgebra", "Logging", "MathOptInterface", "Requires", "Roots", "Statistics", "TestEnv"]
-git-tree-sha1 = "76ec1726c30c29413791fa6c6e9768697528cc7e"
-repo-rev = "master"
-repo-url = "https://github.com/NatLabRockies/REopt.jl.git"
+git-tree-sha1 = "5a39f3ecddba40783e3bee8430f92223cf1e85ab"
+registries = "General"
 uuid = "d36ad4e8-d74a-4f7a-ace1-eaea049febf6"
-version = "1.0.1"
+version = "1.1.0"
 
 [[deps.Random]]
 deps = ["SHA"]
