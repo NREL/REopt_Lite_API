@@ -1178,10 +1178,10 @@ version = "1.11.0"
 
 [[deps.REopt]]
 deps = ["ArchGDAL", "CSV", "CoolProp", "DataFrames", "Dates", "DelimitedFiles", "HTTP", "JLD", "JSON", "JuMP", "LinDistFlow", "LinearAlgebra", "Logging", "MathOptInterface", "Requires", "Roots", "Statistics", "TestEnv"]
-git-tree-sha1 = "d6b28fb7f1f84c30e0720be65e0e0db297fb548d"
+git-tree-sha1 = "5a39f3ecddba40783e3bee8430f92223cf1e85ab"
 registries = "General"
 uuid = "d36ad4e8-d74a-4f7a-ace1-eaea049febf6"
-version = "1.0.1"
+version = "1.1.0"
 
 [[deps.Random]]
 deps = ["SHA"]
