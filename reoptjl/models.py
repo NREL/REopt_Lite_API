@@ -711,7 +711,7 @@ class FinancialInputs(BaseModel, models.Model):
         default=25,
         validators=[
             MinValueValidator(1),
-            MaxValueValidator(75)
+            MaxValueValidator(MAX_YEARS)
         ],
         blank=True,
         help_text="Analysis period in years. Must be integer."
@@ -5243,7 +5243,7 @@ class CHPInputs(BaseModel, models.Model):
     fuel2_switch_start_year = models.IntegerField(
         validators=[
             MinValueValidator(1),
-            MaxValueValidator(75)
+            MaxValueValidator(MAX_YEARS)
         ],
         null=True,
         blank=True,
@@ -9322,7 +9322,7 @@ class GHPInputs(BaseModel, models.Model):
     ghx_useful_life_years = models.IntegerField(
         validators=[
             MinValueValidator(1),
-            MaxValueValidator(75)
+            MaxValueValidator(MAX_YEARS)
         ],
         blank=True,
         default=50,
