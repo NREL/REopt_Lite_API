@@ -31,7 +31,11 @@
     "fuel_cost_per_mmbtu": 10.0,
     "om_cost_per_kwh": 0.0246,
     "absorption_chiller_cop":0.7,
-    "include_cooling_in_chp_size": false
+    "include_cooling_in_chp_size": false,
+    "fuel2_type": "propane",
+    "fuel2_cost_per_mmbtu": 100.0,
+    "fuel_max_period": 8760,
+    "fuel_max_mmbtu_per_period": 10000000
     },
   "AbsorptionChiller":{
     "cop": 3.4,
