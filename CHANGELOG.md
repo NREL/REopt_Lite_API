@@ -25,7 +25,7 @@ Classify the change according to the following categories:
     ##### Removed
     ### Patches
 
-## dual-fuel-chp
+## v3.25.0
 ### Minor Updates
 ##### Added
 - `reoptjl/models.py`: Added dual-fuel CHP inputs to **CHPInputs** to match REopt.jl. A second fuel is set with **fuel2_type**, **fuel2_cost_per_mmbtu**, **fuel2_cost_escalation_rate_fraction**, **fuel2_renewable_energy_fraction** and **fuel2_emissions_factor_lb_{CO2,NOx,SO2,PM25}_per_mmbtu**. It is used either to top up a limited fuel 1, with **fuel_max_period** (hour, day, week or month) and **fuel_max_mmbtu_per_period**, or in place of fuel 1 from **fuel2_switch_start_year** on. **fuel_max_period** without a fuel 2 is a cap on the CHP fuel use. "custom" is now an allowed **fuel_type** and **fuel2_type**, with the escalation rate, renewable fraction and emissions factors provided as inputs. Validation is in **CHPInputs.clean**.
